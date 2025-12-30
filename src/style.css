@@ -1,0 +1,35 @@
+:root{
+  --theme: #432;
+  --emphasis: #000000;
+  --common: #333333;
+  --muted: #888888;
+  --bg: #ffffff;
+  --radius: 12px;
+  --max-width: 1200px;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: var(--common);
+  background: var(--bg);
+}
+
+*{box-sizing:border-box}
+html,body,#app{height:100%;margin:0}
+
+.page-container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:24px;
+}
+
+.card{
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:8px;cursor:pointer}
+.btn-primary{background:var(--theme);color:#fff}
+.rect{border-radius:var(--radius)}
+
+.text-muted{color:var(--muted)}
+.text-common{color:var(--common)}
+.text-emph{color:var(--emphasis)}
